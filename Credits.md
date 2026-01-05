@@ -1,9 +1,11 @@
-# UI/HUD
+# Info
+Various required credits will be listed here. Useful for content creators to paste in video descriptions as needed.
+
+## UI/HUD
 Edited from the Greek Angel Vol.3 HUD by Chamby (https://mcmodels.net/vendors/62/chamby).
 
 
-***
-# Music 
+## Music 
 Alexander Nakarada (https://www.creatorchords.com)
 Licensed under Creative Commons BY Attribution 4.0 License
 https://creativecommons.org/licenses/by/4.0/

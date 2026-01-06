@@ -5,7 +5,7 @@ Various required credits will be listed here. Useful for content creators to pas
 Edited from the Greek Angel Vol.3 HUD by Chamby (https://mcmodels.net/vendors/62/chamby).
 
 ## Map
-Beautiful custom map commissioned from Zhyrr. (https://www.patreon.com/cw/ZhyrrDesigns)
+Beautiful custom map commissioned from Zhyrr (https://www.patreon.com/cw/ZhyrrDesigns)
 
 ## Music 
 Alexander Nakarada (https://www.creatorchords.com)

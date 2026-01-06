@@ -12,5 +12,5 @@ https://creativecommons.org/licenses/by/4.0/
 
 ***
 Solas Composer (https://soundcloud.com/solas_composer)
-Licensed under Creative Commons BY Attribution 4.0 License
+Licensed under Creative Commons BY-SA Attribution 4.0 License
 https://creativecommons.org/licenses/by-sa/4.0/

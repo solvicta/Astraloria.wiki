@@ -7,6 +7,10 @@ Edited from the Greek Angel Vol.3 HUD by Chamby (https://mcmodels.net/vendors/62
 ## Map
 Beautiful custom map commissioned from Zhyrr (https://www.patreon.com/cw/ZhyrrDesigns)
 
+## Fonts
+Title font by .
+
+
 ## Sound Effects
 Custom engine for Ambient Sounds 6. 
 

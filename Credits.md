@@ -29,3 +29,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 
 ***
 Peritune (https://peritune.com) (https://peritune.itch.io)
+
+***
+Eclipzodiac (https://eclipzodiac.itch.io)
+

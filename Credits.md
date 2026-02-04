@@ -36,6 +36,7 @@ https://creativecommons.org/licenses/by/4.0/
 foggysunrise (https://foggysunrise.itch.io)
 Licensed under Creative Commons BY Attribution 4.0 International License
 https://creativecommons.org/licenses/by/4.0/
+
 ***
 TheoAllen (https://theoallen.itch.io)
 
@@ -44,4 +45,8 @@ Venblade Music (https://venblademusic.itch.io)
 
 ***
 Eclipzodiac (https://eclipzodiac.itch.io)
+
+***
+T-STUDIO (https://t-studio-tst.itch.io) (https://tnosite.com/en)
+みんなの創作支援サイトＴスタ
 

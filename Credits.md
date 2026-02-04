@@ -29,7 +29,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 
 ***
 Peritune (https://peritune.com) (https://peritune.itch.io)
-"PeriTune" is a free music resource site offering high-quality (MP3, 192kbps) music that can be used for any purpose, whether personal, commercial, general, or adult. (https://peritune.com/about)
+Licensed under Creative Commons BY Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
 
 ***
 Eclipzodiac (https://eclipzodiac.itch.io)

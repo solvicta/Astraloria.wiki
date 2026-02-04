@@ -36,5 +36,8 @@ https://creativecommons.org/licenses/by/4.0/
 TheoAllen (https://theoallen.itch.io)
 
 ***
+Venblade Music (https://venblademusic.itch.io)
+
+***
 Eclipzodiac (https://eclipzodiac.itch.io)
 

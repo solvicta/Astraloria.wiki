@@ -38,7 +38,7 @@ Licensed under Creative Commons BY Attribution 4.0 International License
 https://creativecommons.org/licenses/by/4.0/
 
 ***
-TheoAllen (https://theoallen.itch.io)
+Blayne Norrick (https://blayne-norrick.itch.io)
 
 
 

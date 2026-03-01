@@ -17,8 +17,9 @@ Custom engine for Ambient Sounds 6.
 
 Sounds from:
 * Joseph SARDIN - BigSoundBank.com
-* Freesound.org
-* Opengameart.org
+* freesound.org
+* opengameart.org
+* universal-soundbank.com
 
 ## Music 
 Solas Composer (https://soundcloud.com/solas_composer)

@@ -20,6 +20,7 @@ Sounds from:
 * freesound.org
 * opengameart.org
 * universal-soundbank.com
+* freesound.org/people/klankbeeld/
 
 ## Music 
 Solas Composer (https://soundcloud.com/solas_composer)
